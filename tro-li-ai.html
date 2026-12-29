@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trợ lí AI hỏi đáp | Ý Yên – Quê hương số</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="dau-trang">
+    <div class="khung dau-trang__noi-dung">
+      <a href="index.html" class="logo"><img src="images/logo-y-yen.png" alt="Ý Yên – Ninh Bình" width="489" height="182"></a>
+      <button class="nut-menu" id="nutMenu" aria-label="Mở menu" aria-expanded="false">&#9776;</button>
+      <nav class="menu" id="menuChinh">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="lang-nghe.html">Làng nghề truyền thống</a></li>
+          <li><a href="y-yen-hom-nay.html">Ý Yên hôm nay</a></li>
+          <li><a href="tro-li-ai.html" class="dang-xem">Trợ lí AI</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="khung muc">
+    <h1>Trợ lí hỏi đáp về quê hương Ý Yên</h1>
+
+    <section class="tro-chuyen" aria-label="Khung trò chuyện">
+      <div class="tro-chuyen__tin-nhan" id="vungTinNhan" aria-live="polite">
+        <div class="tin tin--tro-li">Xin chào! Mình có thể trả lời về lịch sử, làng nghề, di tích và xã Ý Yên hôm nay. Bạn hãy chọn câu gợi ý hoặc nhập câu hỏi.</div>
+      </div>
+
+      <div class="goi-y" id="vungGoiY">
+        <button type="button" class="nut-goi-y">Ý Yên có những làng nghề nào?</button>
+        <button type="button" class="nut-goi-y">Lịch sử nghề đúc đồng thôn Tống Xá</button>
+        <button type="button" class="nut-goi-y">Nghề làm trống da trâu Tống Xá</button>
+        <button type="button" class="nut-goi-y">Quy trình đúc đồng</button>
+        <button type="button" class="nut-goi-y">Làng mộc La Xuyên nay thuộc xã nào?</button>
+        <button type="button" class="nut-goi-y">Quy trình sơn mài Cát Đằng</button>
+        <button type="button" class="nut-goi-y">Ý Yên hiện nay thuộc tỉnh nào?</button>
+        <button type="button" class="nut-goi-y">Mua đồ đồng ở đâu?</button>
+        <button type="button" class="nut-goi-y">Nét văn hóa đặc sắc của Ý Yên</button>
+      </div>
+
+      <form class="tro-chuyen__nhap" id="formHoi">
+        <label for="oCauHoi" class="an-chu">Nhập câu hỏi</label>
+        <input type="text" id="oCauHoi" placeholder="Ví dụ: Làng La Xuyên nay thuộc xã nào?" maxlength="200" autocomplete="off" required>
+        <button type="submit" class="nut" id="nutGui">Gửi</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="chan-trang">
+    <div class="khung">
+      <h2>Thông điệp</h2>
+      <p>"Giữ lửa nghề – Nối nhịp số": mỗi người con Ý&nbsp;Yên có thể trở thành một đại sứ giới thiệu quê hương.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/du-lieu.js"></script>
+  <script src="js/tro-li.js"></script>
+</body>
+</html>
